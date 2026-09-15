@@ -1,0 +1,31 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Ejecutar StreamGrab",
+            "type": "process",
+            "command": "${workspaceFolder}\\.venv\\python.exe",
+            "args": [
+                "${workspaceFolder}\\streamgrab.py"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Ejecutar pruebas",
+            "type": "process",
+            "command": "${workspaceFolder}\\.venv\\python.exe",
+            "args": [
+                "-m",
+                "unittest",
+                "-v"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": []
+        }
+    ]
+}
