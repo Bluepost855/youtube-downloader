@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+python-*.exe
+python-install.log
+prueba/
+history.json
+vendor/
+build/
+dist/
+*.spec
+.venv/
+.vscode-data/
+.vscode-extensions/
